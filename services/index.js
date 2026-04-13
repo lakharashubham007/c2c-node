@@ -1,0 +1,15 @@
+module.exports.authService = require("./auth.service");
+module.exports.userService = require("./user.service");
+module.exports.tokenService = require("./token.service");
+module.exports.sidebarMenuService = require("./sidebarMenu.service");
+module.exports.permissionService = require("./permission.service");
+module.exports.roleService = require("./role.service");
+module.exports.newsService = require("./news.service");
+module.exports.authorService = require("./author.service");
+module.exports.categoryService = require("./category.service");
+module.exports.subCategoryService = require("./subCategory.service");
+module.exports.shortNewsService = require("./shortNews.service");
+module.exports.latestReviewService = require("./latestReview.service");
+module.exports.articleService = require("./article.service");
+module.exports.videoNewsService = require("./videoNews.service");
+module.exports.analyticsService = require("./analytics.service");

@@ -1,0 +1,14 @@
+module.exports.authController = require("./auth.controller");
+module.exports.sidebarMenuController = require("./sidebarMenu.controller");
+module.exports.permissionController = require("./permission.controller");
+module.exports.roleController = require("./role.controller");
+module.exports.employeeController = require("./employee.controller");
+module.exports.newsController = require("./news.controller");
+module.exports.authorController = require("./author.controller");
+module.exports.categoryController = require('./category.controller');
+module.exports.subCategoryController = require('./subcategory.controller');
+module.exports.shortNewsController = require('./shortNews.controller');
+module.exports.latestReviewController = require('./latestReview.controller');
+module.exports.articleController = require('./article.controller');
+module.exports.videoNewsController = require('./videoNews.controller');
+module.exports.analyticsController = require('./analytics.controller');
